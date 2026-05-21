@@ -1,0 +1,13 @@
+
+
+GET http://localhost:3000/users/
+
+
+POST http://localhost:3000/users/
+Content-Type: "application/json"
+{
+    "name": "Aana",
+    "email": "aana@gmail.com",
+    "password": "aana123*",
+    "role": "student"
+}
