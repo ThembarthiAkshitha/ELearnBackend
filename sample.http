@@ -1,13 +1,46 @@
 
+###
+GET http://localhost:3001/users/
 
-GET http://localhost:3000/users/
+###
+POST http://localhost:3001/users/
+Content-Type: application/json
 
+# {
+#     "name": "Johnnavi",
+#     "email": "johnavi@gmail.com",
+#     "password": "johnavi123*",
+#     "role": "instructor"
+# }
 
-POST http://localhost:3000/users/
-Content-Type: "application/json"
+###
+GET http://localhost:3001/users/16/
+
+###
+GET http://localhost:3001/all-instructors/
+###
+GET http://localhost:3001/courses/
+
+###
+POST http://localhost:3001/courses/ 
+Content-Type: application/json
+
 {
-    "name": "Aana",
-    "email": "aana@gmail.com",
-    "password": "aana123*",
-    "role": "student"
+  "courseName":"MERN Full-stack",
+  "description": "Quizzes related to Html, Css, Js etc...",
+  "instructorId": 3
 }
+
+###
+PUT http://localhost:3001/courses/1/
+Content-Type: application/json
+
+{
+  "description": "Quizzes related to Html, Css, Js etc..."
+}
+
+###
+GET http://localhost:3001/courses/4/
+
+###
+GET http://localhost:3001/quizzes/4
